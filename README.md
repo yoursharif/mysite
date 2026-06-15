@@ -1,2 +1,2 @@
-# MySite iis my tetsting portfolio website.
+# MySite is my tetsting portfolio website.
 ## About Me
